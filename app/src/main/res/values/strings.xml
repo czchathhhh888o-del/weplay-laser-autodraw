@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WePlay Laser AutoDraw</string>
+    <string name="accessibility_label">WePlay Laser AutoDraw Touch Service</string>
+    <string name="accessibility_desc">Taps WePlay pen and draws calibrated strokes directly inside WePlay canvas.</string>
+</resources>
