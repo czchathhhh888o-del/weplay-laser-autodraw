@@ -3,7 +3,7 @@
 Generated automatically from **WePlay Laser Studio**.
 
 - Artwork: **Roaring Lion**
-- Laser Duration: **3s**
+- Laser Duration: **2.5s**
 - Strokes baked in `app/src/main/assets/calibrated_artwork.json`
 
 ## Features

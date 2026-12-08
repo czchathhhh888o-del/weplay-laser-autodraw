@@ -1,10 +1,10 @@
 {
   "title": "Roaring Lion",
-  "durationSeconds": 3,
+  "durationSeconds": 2.5,
   "aspectRatio": 0.8691,
   "box": {
-    "x": 0.16,
-    "y": 0,
+    "x": 0.08,
+    "y": 0.08,
     "width": 0.84,
     "height": 0.84
   },

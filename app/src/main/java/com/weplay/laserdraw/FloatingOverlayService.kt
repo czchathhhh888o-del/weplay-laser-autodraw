@@ -475,7 +475,7 @@ class FloatingOverlayService : Service() {
         blackPinView.visibility = View.GONE
         clearPinView.visibility = View.GONE
 
-        val speedSec = prefs.getFloat("laser_speed_sec", 3.0f)
+        val speedSec = prefs.getFloat("laser_speed_sec", 2.5f)
         val autoTapPen = prefs.getBoolean("auto_tap_pen", true)
         val autoTapColor = prefs.getBoolean("auto_tap_color", true)
         val autoTapClear = prefs.getBoolean("auto_tap_clear", false)
