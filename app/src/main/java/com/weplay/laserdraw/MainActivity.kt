@@ -117,7 +117,7 @@ class MainActivity : AppCompatActivity() {
         artCard.addView(galleryRow)
 
         val initialJson = AndroidBitmapTracer.loadActiveArtworkJson(this)
-        val defaultSpeed = initialJson.optDouble("durationSeconds", 2.5).toFloat()
+        val defaultSpeed = initialJson.optDouble("durationSeconds", 3.0).toFloat()
         val savedSpeed = prefs.getFloat("laser_speed_sec", defaultSpeed)
 
         val speedLabel = TextView(this).apply {
